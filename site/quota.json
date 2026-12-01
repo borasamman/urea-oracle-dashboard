@@ -6,14 +6,14 @@
  "initial_t": 890000,
  "balance_t": 0,
  "used_t": 890000,
- "awaiting_t": 150,
+ "awaiting_t": 22,
  "critical": true,
  "exhaustion_date": "2026-11-25",
  "last_import": "2026-11-25",
- "last_allocation": "2026-11-27",
- "source_update": "2026-11-27",
+ "last_allocation": "2026-11-30",
+ "source_update": "2026-11-30",
  "source": "https://ec.europa.eu/taxation_customs/dds2/taric/quota_tariff_details.jsp?Lang=en&StartDate=2026-05-30&Code=090173",
- "fetched": "2026-11-28",
+ "fetched": "2026-12-01",
  "history": [
   [
    "2026-09-08",
@@ -201,6 +201,10 @@
   ],
   [
    "2026-11-27",
+   0
+  ],
+  [
+   "2026-11-30",
    0
   ]
  ]
